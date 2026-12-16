@@ -6,6 +6,9 @@
       "channel": "1.13"
     }
   },
+  "containerEnv": {
+    "JULIA_CPU_TARGET": "generic;sandybridge,-xsaveopt,clone_all;haswell,-rdrnd,base(1)"
+  },
   "forwardPorts": [1234],
   "portsAttributes": {
     "1234": {

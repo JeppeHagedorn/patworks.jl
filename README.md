@@ -8,13 +8,18 @@ cut covers SNV, PCA, PLS regression and cross-validation, with an interactive
 
 1. On GitHub, choose **Code → Codespaces → Create codespace** on this branch.
 2. Wait for the container to build. The first build installs Julia and precompiles
-   the packages, which takes several minutes. A Codespaces prebuild includes this
-   step, so codespaces created from a prebuild skip the wait.
+   the packages, which takes around ten minutes on a 2-core machine. Set up a
+   Codespaces prebuild for the repository (**Settings → Codespaces**) so this happens
+   ahead of time; codespaces created from a prebuild skip the wait.
 3. Pluto starts in a terminal when the editor attaches, and port 1234 opens in your
    browser. Pick `notebooks/beer.jl` from the list of running notebooks.
 
 If the browser tab does not open by itself, open port 1234 from the **Ports** panel.
 To restart Pluto, run `julia --project=notebooks start_pluto.jl`.
+
+The container sets `JULIA_CPU_TARGET` so that packages compiled during a prebuild stay
+valid on whatever CPU the codespace later runs on. Without it Julia compiles for the
+CPU of the build machine and may recompile everything when the codespace starts.
 
 In a Codespace Pluto runs without its access secret, because the forwarded port is
 already behind your GitHub login. Leave the port visibility on **Private**.
