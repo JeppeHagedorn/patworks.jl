@@ -6,6 +6,7 @@
 # port already sits behind your GitHub login. Keep that port private: anyone who
 # can reach a Pluto server can run code on it. Everywhere else Pluto keeps its
 # secret and opens your browser with it.
+println("Loading Pluto. If the packages are not precompiled yet, this takes a few minutes with no output.")
 import Pluto
 import Sockets
 
