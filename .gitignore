@@ -1,0 +1,5 @@
+# The package itself is a library, so its manifest is not committed.
+# notebooks/Manifest.toml is committed: it pins what the notebook runs on.
+/Manifest.toml
+*.jl.cov
+*.jl.mem

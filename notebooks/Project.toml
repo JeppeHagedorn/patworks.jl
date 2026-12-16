@@ -1,0 +1,9 @@
+[deps]
+DelimitedFiles = "8bb1440f-4735-579b-a4ab-409b98df4dab"
+PATworks = "1d91b381-fe3e-48bb-a8f8-b70b80319c80"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+PlutoPlotly = "8e989ff0-3d88-8e9f-f020-2b208a939ff0"
+PlutoUI = "7f904dfe-b85e-4ff6-b463-dae2292396a8"
+
+[sources]
+PATworks = {path = ".."}
